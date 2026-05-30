@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Environment variables
+.env
+
+# Virtual environment
+venv/
+.venv/
+
+# Jupyter notebooks
+.ipynb_checkpoints
+
+# Editor
+.idea/
+.vscode/
+.DS_Store
+
+# Logs
+*.log
+
+# Large model files (download separately)
+data/glove.42B.300d.txt
+data/*.bin
+data/*.pt
+data/*.pth
+models/
+saved_models/
+~/.cache/huggingface/
+
+# Generated outputs
+*.out
