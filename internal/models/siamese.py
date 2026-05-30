@@ -100,7 +100,7 @@ class SiameseQA:
         )
         shared_dense = Dense(settings.siamese_lstm_units, activation="relu")
 
-        question_out = shared_dense(shared_lstm(embedding_layer(question_input)))
+        _ = shared_dense(shared_lstm(embedding_layer(question_input)))
         answer_out = shared_dense(shared_lstm(embedding_layer(answer_input)))
 
         output = Dense(vocab_size, activation="softmax")(answer_out)
