@@ -1,0 +1,13 @@
+# docker-compose.yml
+# Runs the Wikipedia QA Gradio app locally
+
+services:
+  gradio:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "7860:7860"
+    env_file:
+      - .env
+    restart: unless-stopped
