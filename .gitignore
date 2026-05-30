@@ -27,7 +27,7 @@ data/glove.42B.300d.txt
 data/*.bin
 data/*.pt
 data/*.pth
-models/
+/models/
 saved_models/
 ~/.cache/huggingface/
 
